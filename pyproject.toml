@@ -1,0 +1,17 @@
+[project]
+name = "ambient-light-tool"
+version = "1.0.0"
+description = "桌面顶部氛围流光 + 底部音频频谱律动光效"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=1.26",
+    "soundcard>=0.4.6",
+    "PySide6>=6.6",
+]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["ambient_light"]
